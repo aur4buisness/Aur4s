@@ -1,0 +1,24 @@
+body {
+    background-image: url('Main_Wallpaper.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+.nav_buttons {
+    text-align: center;
+    margin-top: 10px;
+    color: whitesmoke;
+    font-size: 1.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    border-radius: 2px;
+    border: 1px solid whitesmoke;
+    transition: background-color 1s ease-in-out;
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px 20px;
+    font-weight: bold;
+    animation: fadeIn 2s ease-in-out;
+}
